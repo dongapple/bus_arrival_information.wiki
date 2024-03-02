@@ -1,6 +1,6 @@
-<h1><a href="https://github.com/dongapple/bus_arrival_information/wiki#home">Home</h1>
+<h1><a href="https://github.com/dongapple/bus_arrival_information/wiki#home">Home</a></h1>
 <h1>Convention</h1>
-<ul> 
-<li>Commit Convention</li>
-<li>Coding Convention</li>
-</ul>
+  <ul> 
+    <li><a href="https://github.com/dongapple/bus_arrival_information/wiki/Commit-Convention">Commit Convention</a></li>
+    <li><a href="#">Coding Convention</a></li>
+  </ul>
